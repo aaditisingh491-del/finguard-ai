@@ -2,6 +2,14 @@
 
 FinGuard is a simulated financial ledger and risk analysis portfolio application. All balances and transactions are synthetic: it does not connect bank accounts, process payments, or move real money.
 
+## Interface
+
+![FinGuard desktop landing page](docs/screenshots/landing-desktop.jpg)
+
+[View the mobile landing page](docs/screenshots/landing-mobile.jpg).
+
+The landing page includes an accessible carousel with manual controls, pause and reduced-motion support. The dashboard provides an interactive activity chart, searchable transactions, rule-based alerts, a risk gauge, and Gemini-powered advisory analysis.
+
 ## Features
 
 - Private user accounts with bcrypt password hashing, HTTP-only JWT cookies, same-origin checks and rate limits.
