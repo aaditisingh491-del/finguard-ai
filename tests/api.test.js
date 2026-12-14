@@ -1,0 +1,4 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');const request=require('supertest');const {createApp}=require('../src/app');process.env.JWT_SECRET='test-only-secret-at-least-thirty-two-characters';const app=createApp({query:async()=>{throw new Error('unexpected database access')}});
+test('health and unauthenticated endpoints',async()=>{assert.equal((await request(app).get('/health')).status,200);assert.equal((await request(app).get('/api/dashboard')).status,401)});
+test('rejects cross-origin cookie mutation',async()=>{assert.equal((await request(app).post('/api/logout').set('Origin','https://evil.example')).status,403)});
+test('rejects malformed input',async()=>{const r=await request(app).post('/api/register').send({email:'invalid',password:'short'});assert.equal(r.status,400)});
