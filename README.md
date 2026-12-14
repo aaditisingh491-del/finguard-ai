@@ -2,6 +2,10 @@
 
 FinGuard is a simulated financial ledger and risk analysis portfolio application. All balances and transactions are synthetic: it does not connect bank accounts, process payments, or move real money.
 
+## Live demo
+
+[Open FinGuard](https://finguard-ai-kt1m.onrender.com/) — a synthetic financial simulation hosted on Render’s free tier. The service may take time to wake after inactivity.
+
 ## Interface
 
 ![FinGuard desktop landing page](docs/screenshots/landing-desktop.jpg)
